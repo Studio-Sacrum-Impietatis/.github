@@ -25,12 +25,16 @@ We make quiet, everyday places feel wrong — a laundromat at 2 a.m., a hallway 
 
 | Project | Status |
 |---|---|
-| **LAUNDROMAT** (코인세탁소) — the machines never stop. Neither does the night shift. | 🔨 In development · Steam 2027 |
+| [**LAUNDROMAT** (코인세탁소)](https://laundromat-teaser.sacrumimpietatis.com/en/about/) — the machines never stop. Neither does the night shift. | 🔨 In development · Steam, June 2027 |
 | **SPECTRUM** — a psychological game. What you believe is what they'll use against you. | 🌑 In development |
+| [**O.I.S.** (국제누수조사국)](https://www.youtube.com/@officium_stillicidii_intl): a horror video channel. Case files of an agency that investigates what seeps through. All records are fiction. | 🌒 First video in production |
 
 ### 🔗 Elsewhere
 
-[Blog](https://vinylims.com) · Steam (coming soon) · YouTube (coming soon)
+O.I.S.: [YouTube](https://www.youtube.com/@officium_stillicidii_intl) · [Instagram](https://www.instagram.com/officium_stillicidii_intl/)<br>
+Open source: [ai-bigband](https://github.com/Studio-Sacrum-Impietatis/ai-bigband) · [custos](https://github.com/Studio-Sacrum-Impietatis/custos)<br>
+Developer: [Blog](https://vinylims.com) · [Links](https://link.vinylims.com)<br>
+Steam (coming soon)
 
 ---
 
