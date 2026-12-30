@@ -19,6 +19,6 @@ Decided by the repository owner on 2026-12-07. This rule overrides any session, 
 
 Owner rule, 2026-12-07: work records must survive session compaction with zero loss.
 
-- Right after opening or merging a PR, or making a decision, add a row to the project shared folder `worklog/WORKLOG.md` (`/mnt/project-files/worklog/WORKLOG.md`): date (KST), repo, PR, state, thread title, summary. No thread link. Do not wait for the end of the session.
-- Keep a handoff note (state, next step) for work in progress in the same file. Follow the rules at the top of that file.
+- Right after opening, merging or closing a PR, or making a decision, append one line to your thread's own log `worklog/log/<thread-slug>.md` in the project shared folder. Never write `worklog/WORKLOG.md`: only the coordinator does. Do not wait for the end of the session.
+- Keep state and next step in the thread status file `worklog/threads/<thread-slug>.md`.
 - Studio-wide rules: [studio-devops `RULES.md`](https://github.com/Studio-Sacrum-Impietatis/studio-devops/blob/main/RULES.md) §1.
