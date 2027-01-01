@@ -30,14 +30,18 @@ We make quiet, everyday places feel wrong — a laundromat at 2 a.m., a hallway 
 | **안전수칙은 피로 쓰여진다**: a horror game for mobile and Steam. | 🕯️ Prototype |
 | **GOOD BOY** (굿보이): a horror game for mobile and Steam. | 🕯️ Prototype |
 | **BEFORE IT DRIES** (마르기 전에): a horror game for mobile and Steam. | 🕯️ Prototype |
-| [**O.I.S.** (국제누수조사국)](https://www.youtube.com/@officium_stillicidii_intl): a horror video channel. Case files of an agency that investigates what seeps through. All records are fiction. | 🌒 First video in production |
+| [**O.I.S.** (국제누수조사국)](https://ois.sacrumimpietatis.com/): a horror video channel. Case files of an agency that investigates what seeps through. All records are fiction. | 🌕 Now on YouTube |
 
 ### 🔗 Elsewhere
 
-O.I.S.: [YouTube](https://www.youtube.com/@officium_stillicidii_intl) · [Instagram](https://www.instagram.com/officium_stillicidii_intl/)<br>
-Open source: [ai-bigband](https://github.com/Studio-Sacrum-Impietatis/ai-bigband) · [custos](https://github.com/Studio-Sacrum-Impietatis/custos)<br>
+O.I.S.: [Website](https://ois.sacrumimpietatis.com/) · [YouTube](https://www.youtube.com/@officium_stillicidii_intl) · [Instagram](https://www.instagram.com/officium_stillicidii_intl/)<br>
 Developer: [Blog](https://vinylims.com) · [Links](https://link.vinylims.com)<br>
 Steam (coming soon)
+
+### 🛠️ Open source
+
+- [**ai-bigband**](https://github.com/Studio-Sacrum-Impietatis/ai-bigband): how we run several AI agents and platforms side by side. Roles, work records, rules and cross-model review, with the pitfalls we hit. Written in Korean.
+- [**custos**](https://github.com/Studio-Sacrum-Impietatis/custos): a small monitor for AI coding plan limits. It shows what is used, what is left and when it resets, on a web dashboard for people and over MCP for agents.
 
 ---
 
